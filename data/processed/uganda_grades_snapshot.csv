@@ -1,14 +1,14 @@
 grade_key,grade,price,currency,level,updated_utc,usd_ugx_rate
-screen_18,Screen 18,148.79,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-screen_15,Screen 15,143.79,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-screen_12,Screen 12,140.79,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-bugisu_aa,Bugisu AA,270.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-bugisu_a,Bugisu A,269.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-bugisu_pb,Bugisu PB,269.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-bugisu_b,Bugisu B,267.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-wugar,Wugar,268.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-drugar,Drugar,249.35,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
-kiboko,Kiboko,5000.0,UGX/kg,farmgate,2026-12-09T03:00:30.483252+00:00,4092.27
-faq,FAQ,11000.0,UGX/kg,farmgate,2026-12-09T03:00:30.483252+00:00,4092.27
-arabica_parchment,Arabica Parchment,16000.0,UGX/kg,farmgate,2026-12-09T03:00:30.483252+00:00,4092.27
-drugar_clean,Drugar Coffee (Clean),15000.0,USc/kg,fob,2026-12-09T03:00:30.483252+00:00,4092.27
+screen_18,Screen 18,139.58,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+screen_15,Screen 15,134.58,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+screen_12,Screen 12,131.58,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+bugisu_aa,Bugisu AA,264.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+bugisu_a,Bugisu A,263.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+bugisu_pb,Bugisu PB,263.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+bugisu_b,Bugisu B,261.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+wugar,Wugar,262.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+drugar,Drugar,243.95,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
+kiboko,Kiboko,5000.0,UGX/kg,farmgate,2026-12-10T03:00:32.793546+00:00,4175.76
+faq,FAQ,11000.0,UGX/kg,farmgate,2026-12-10T03:00:32.793546+00:00,4175.76
+arabica_parchment,Arabica Parchment,16000.0,UGX/kg,farmgate,2026-12-10T03:00:32.793546+00:00,4175.76
+drugar_clean,Drugar Coffee (Clean),15000.0,USc/kg,fob,2026-12-10T03:00:32.793546+00:00,4175.76
